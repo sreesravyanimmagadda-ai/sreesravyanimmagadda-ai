@@ -35,20 +35,15 @@ Flask, ChromaDB, NumPy, Pandas, SciPy, Git, Linux
 
 ## Featured Projects
 
+
+### AI Resume Analyzer
+Developed an AI-powered resume analysis system using Python and Streamlit that compares resumes with job descriptions using embedding-based semantic similarity (SentenceTransformers) and cosine similarity scoring. Implemented skill matching, missing skill detection, and actionable suggestions for resume optimization.
+
 ### RAG-Based Document Question Answering System
-Built a Retrieval-Augmented Generation system that ingests documents, creates embeddings, and retrieves relevant information using semantic search and LLM reasoning.
+Built a Retrieval-Augmented Generation system that ingests documents, generates embeddings, and retrieves relevant information using semantic search and LLM-based reasoning.
 
 ### Voice-Based Disease Detection
 Designed a speech-based disease classification model using acoustic feature extraction and deep learning techniques.
-
-### Stock Price Prediction with LSTM
-Developed a 3-layer LSTM neural network for financial time-series forecasting using historical stock data.
-
-### Self-Driving Car Simulation
-Created a neural-network-driven vehicle simulation with real-time sensor inputs and decision-making visualization.
-
-### FIR Low-Pass Filter (Digital Signal Processing)
-Implemented a window-method FIR low-pass filter using FFT-based frequency analysis for signal processing applications.
 
 ---
 
